@@ -21,3 +21,12 @@ I am interested in financial and business analytics, and in using data and techn
 | Visualization | Power BI, Tableau, Matplotlib |
 | Databases | MySQL, SQL Server |
 | Collaboration | GitHub |
+
+## Connect With Me
+
+- **LinkedIn:** Zoe Ikedum
+- **Email:** [ikedumzoe@gmail.com](mailto:ikedumzoe@gmail.com)
+
+---
+
+*Learning, building, and exploring the possibilities of technology, one project at a time.* ♡
